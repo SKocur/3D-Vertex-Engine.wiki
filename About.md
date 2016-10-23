@@ -1,1 +1,1 @@
-3D Vertex Engine - generates 3D world using vertexes. 
+3D Vertex Engine - generates 3D world using vertices. 
